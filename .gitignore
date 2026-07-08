@@ -1,0 +1,154 @@
+############################################################
+# AI Career Mentor - .gitignore
+############################################################
+
+########################
+# Python
+########################
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+########################
+# Virtual Environments
+########################
+
+venv/
+env/
+ENV/
+.venv/
+
+########################
+# Environment Variables
+########################
+
+.env
+.env.*
+!.env.example
+
+########################
+# Jupyter
+########################
+
+.ipynb_checkpoints/
+
+########################
+# VS Code
+########################
+
+.vscode/
+
+########################
+# PyCharm
+########################
+
+.idea/
+
+########################
+# macOS
+########################
+
+.DS_Store
+
+########################
+# Windows
+########################
+
+Thumbs.db
+desktop.ini
+
+########################
+# Logs
+########################
+
+*.log
+
+########################
+# Temporary Files
+########################
+
+*.tmp
+*.temp
+*.bak
+*.swp
+
+########################
+# Python Testing
+########################
+
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+########################
+# Build Files
+########################
+
+build/
+dist/
+*.egg-info/
+
+########################
+# Node.js (Frontend)
+########################
+
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.next/
+
+########################
+# Uploaded Resume Files
+########################
+
+uploads/*
+!uploads/.gitkeep
+
+########################
+# Extracted Resume Data
+########################
+
+extracted_profiles/*
+!extracted_profiles/.gitkeep
+
+########################
+# ChromaDB Persistent Storage
+########################
+
+chromadb/*
+!chromadb/.gitkeep
+
+########################
+# HuggingFace Cache
+########################
+
+.cache/
+.huggingface/
+
+########################
+# Google Colab
+########################
+
+*.nbconvert.ipynb
+
+########################
+# Miscellaneous
+########################
+
+*.sqlite3
+*.db
+*.pid
+*.seed
+
+############################################################
+# IMPORTANT
+# The following folders/files SHOULD be committed:
+#
+# datasets/
+# knowledge_base/
+# models/
+# notebooks/
+# README.md
+############################################################

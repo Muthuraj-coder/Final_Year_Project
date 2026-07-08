@@ -1,0 +1,8 @@
+{
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "normalized_embeddings": true,
+    "similarity_metric": "Cosine Similarity",
+    "faiss_index": "IndexFlatIP",
+    "total_documents": 2213
+}
